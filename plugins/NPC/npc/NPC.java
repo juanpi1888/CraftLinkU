@@ -244,7 +244,7 @@ final class NPC {
         l.named = s;
         l.show.add(new PacketPlayOutSpawnEntityLiving(s));
         l.ids.add(s.getId());
-        item(l, w, cx, up + .2, cz);
+        item(l, w, cx, up + .2, cz);   // on the console it falls: the translator holds it
         return l;
     }
 

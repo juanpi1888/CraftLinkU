@@ -2,7 +2,7 @@
 
 **Minecraft: Wii U Edition and Minecraft Java 1.12.2 in the same world.**
 
-![A Java island and a Wii U island joined by a bridge](docs/cover.png)
+![The same two players in the same world, seen from Minecraft Java and from Minecraft: Wii U Edition](docs/cover.png)
 
 ### ⬇️ [Download CraftLinkU.exe](../../releases/latest)
 
@@ -47,7 +47,7 @@ To choose another server later, go back to the main menu and press L + R + Minus
 - Join a public server from the Wii U **without having your own PC on**.
 - The servers with the most players come first, and the Wii U can keep **3 favorites** that go on top while they are open. They are saved on the SD card in two copies, when you close the list.
 - **Several worlds** on one server with [ManyWorlds](https://github.com/Muirfield/ManyWorlds), by Alejandro Liu: `/mw create`, `/mw tp` and travel signs.
-- **NPCs and floating texts** that run commands when you hit them, with a Java version of NPC v1, by D4yv1d. Wii U players can use them too.
+- **Floating texts** that run commands when you hit them, with a Java version of NPC v1, by D4yv1d. Wii U players can use them too.
 - **Java messages on the Wii U:** titles, the line over the hotbar, and the names of renamed items and creatures.
 - **Money and factions**, with Java versions of [EconomyAPI](https://github.com/onebone/EconomyS), by onebone, and FactionsPro, by Tethered_, DayKoala and Dorad.
 - **Groups, permissions and chat formats**, with Java versions of PurePerms and PureChat, by 64FF00.
@@ -190,20 +190,19 @@ CraftLink U includes **[ManyWorlds](https://github.com/Muirfield/ManyWorlds), by
 - Players on the same console travel together, and the inventory is the same in every world.
 
 ## NPCs
-CraftLink U includes a Java version of **NPC v1, by D4yv1d**: characters and floating texts that run commands when somebody hits them. The original is a plugin for PocketMine-MP. Wii U players see them and can hit them too. Only operators can create them, from Java:
+CraftLink U includes a Java version of **NPC v1, by D4yv1d**: floating texts, with an item over them, that run commands when somebody hits them. The original is a plugin for PocketMine-MP. Wii U players see them and can hit them too. Only operators can create them, from Java:
 
 | Command | What it does |
 |---|---|
-| `/npc add human <world> <text>` | A character with your skin where you are. The text goes over its head |
-| `/npc add floating <world> <text>` | A floating text with the item in your hand over it |
+| `/npc add floating <world> <text>` | A floating text where you are, with the item in your hand over it |
 | `/npc add text <world> <text>` | The same |
 | `/npc addcmd <command>`, then hit it | The server runs that command every time somebody hits it. `{player}` is who hit it |
 | Hit it with a bone | Removes it |
 | `/sudo <player> <command>` | Makes a player run a command |
 
-- For example: `/npc add human world &eCastle{n}&fHit me to go`, then `/npc addcmd mw tp {player} castle`, and hit it.
+- For example: `/npc add floating world &eCastle{n}&fHit me to go`, then `/npc addcmd mw tp {player} castle`, and hit it.
 - `{n}` is a new line, and `&a`, `&c`... are colors. These change on their own: `{o}` (players online), `{c}` (players in `<world>`), `{tps}`, `{date}`, `{hh:mm:ss}`, and `{top1}`, `{top2}` and `{top3}` (the richest players).
-- **On the Wii U**, the first line of a character goes over its head, up to 15 letters. The others go on a sign in front of it that only Wii U players see: up to 4 lines of 15 letters. Floating texts are signs with the item over them. Looking at one also shows its whole text with colors, drawn by the CraftLink U plugin for Aroma.
+- **On the Wii U**, floating texts are signs with the item over them, which only Wii U players see: up to 8 lines of 15 letters. Looking at one also shows its whole text with colors, drawn by the CraftLink U plugin for Aroma.
 - Settings: `plugins/NPC/config.yml`. The messages can be in Spanish, English or Portuguese.
 
 ## Messages and names on the Wii U

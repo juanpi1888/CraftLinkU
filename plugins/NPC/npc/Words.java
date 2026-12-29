@@ -10,13 +10,13 @@ final class Words {
     private static final List<String> LANGUAGES = Arrays.asList("es", "en", "pt");
     private static void put(String k, String... t) { ALL.put(k, t); }
     static {
-        String use = "Usa: §a/npc add <human|floating|text> <mundo> <texto{n}otra línea>§r o §a/npc addcmd <comando>§r o §a/npc list-entitys";
-        put("use", use, "Use: §a/npc add <human|floating|text> <world> <text{n}another line>§r or §a/npc addcmd <command>§r or §a/npc list-entitys",
+        String use = "Usa: §a/npc add <floating|text> <mundo> <texto{n}otra línea>§r o §a/npc addcmd <comando>§r o §a/npc list-entitys";
+        put("use", use, "Use: §a/npc add <floating|text> <world> <text{n}another line>§r or §a/npc addcmd <command>§r or §a/npc list-entitys",
             "Use: §a\"/npc <addcmd|add> <add:type|addcmd:command> <add:type> <add:level> <add:text...>\"");
         put("no-map", "§eNo existe el mundo %s.", "§eThere is no world called %s.", "§eO mapa %s não foi encontrado.");
         put("created", "§e¡Creado!", "§eCreated!", "§eEntidade spawnada com sucesso!");
         put("texts", "Este NPC tiene el siguiente texto:\n", "This NPC has the following text:\n", "A entidade spawnada conteve os seguintes textos:\n");
-        put("types", "Tipos de NPC (3): §ahuman, floating, text", "Types of NPC (3): §ahuman, floating, text", "Tipos de npc disponiveis (3): §aHuman, Floating, Text");
+        put("types", "Tipos de NPC (2): §afloating, text", "Types of NPC (2): §afloating, text", "Tipos de npc disponiveis (2): §aFloating, Text");
         put("list", "Usa §a/npc list-entitys§r para ver los tipos.", "Use §a/npc list-entitys§r to see the types.", "Use §a\"/npc list-entitys\"§r para uma lista de entidades.");
         put("write-command", "Escribe un comando.", "Write a command.", "Coloque um comando.");
         put("hit-it", "§ePégale a un NPC para darle el comando.", "§eHit an NPC to give it the command.", "§eClique em um npc para adicionar o comando.");

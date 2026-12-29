@@ -129,18 +129,18 @@ public final class NPCMain extends JavaPlugin implements Listener, TabExecutor {
         if (!n.changes()) return n.text;
         Matcher m = VARIABLE.matcher(n.text);
         StringBuffer s = new StringBuffer();
-        while (m.find()) m.appendReplacement(s, Matcher.quoteReplacement(value(n, m.group(1).toLowerCase(Locale.ROOT), m.group())));
+        while (m.find()) m.appendReplacement(s, Matcher.quoteReplacement(value(n, m.group(1).toLowerCase(Locale.ROOT))));
         return m.appendTail(s).toString();
     }
 
-    private String value(NPC n, String k, String same) {
+    private String value(NPC n, String k) {
         switch (k) {
             case "o": return "" + Bukkit.getOnlinePlayers().size();
             case "tps": return String.format(Locale.ROOT, "%.1f", Math.min(20, Bukkit.getTPS()[0]));
             case "c": World w = Bukkit.getWorld(n.map); return "" + (w == null ? 0 : w.getPlayers().size());
             case "date": return ZonedDateTime.now(zone).format(DateTimeFormatter.ofPattern("dd/MM/yyyy"));
             case "hh:mm:ss": return ZonedDateTime.now(zone).format(DateTimeFormatter.ofPattern("HH:mm:ss"));
-            default: return n.human() ? money.top(k.charAt(3) - '0', words.get("nobody")) : same;
+            default: return money.top(k.charAt(3) - '0', words.get("nobody"));
         }
     }
 
@@ -184,7 +184,7 @@ public final class NPCMain extends JavaPlugin implements Listener, TabExecutor {
 
     private boolean add(Player p, String[] a) {
         String type = a.length < 2 ? "" : a[1].toLowerCase(Locale.ROOT);
-        if (!type.matches("human|floating|text")) return wrong(p, words.get("list"));
+        if (!type.matches("floating|text")) return wrong(p, words.get("list"));
         World map = a.length < 3 ? null : Bukkit.getWorld(a[2]);
         if (map == null) {
             sound(p, Sound.ENTITY_BLAZE_SHOOT);
@@ -217,7 +217,7 @@ public final class NPCMain extends JavaPlugin implements Listener, TabExecutor {
         List<String> r = new ArrayList<>();
         if (c.getName().equals("sudo")) return a.length == 1 ? null : r;
         if (a.length == 1) r.addAll(Arrays.asList("add", "addcmd", "list-entitys"));
-        else if (a[0].equalsIgnoreCase("add") && a.length == 2) r.addAll(Arrays.asList("human", "floating", "text"));
+        else if (a[0].equalsIgnoreCase("add") && a.length == 2) r.addAll(Arrays.asList("floating", "text"));
         else if (a[0].equalsIgnoreCase("add") && a.length == 3) for (World w : Bukkit.getWorlds()) r.add(w.getName());
         r.removeIf(x -> !x.toLowerCase(Locale.ROOT).startsWith(a[a.length - 1].toLowerCase(Locale.ROOT)));
         return r;

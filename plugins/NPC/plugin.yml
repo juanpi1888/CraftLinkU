@@ -1,12 +1,12 @@
 name: NPC
 main: npc.NPCMain
-version: 1.0-java1
-description: "Characters and texts that run commands. Java version of NPC v1 by D4yv1d, for Java and Wii U players"
+version: 1.0-java2
+description: "Texts that run commands. Java version of NPC v1 by D4yv1d, for Java and Wii U players"
 authors: [D4yv1d, CraftLink U]
 softdepend: [CraftLink, Vault, EconomyAPI]
 commands:
   npc:
-    description: Creates characters and texts, and gives them commands
+    description: Creates floating texts, and gives them commands
     permission: npc.command
   sudo:
     description: Makes a player run a command
