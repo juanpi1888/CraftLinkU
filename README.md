@@ -41,6 +41,7 @@ To choose another server later, go back to the main menu and press L + R + Minus
 ## Features
 - Run your server and see its **console** and **files** without leaving the app.
 - Worlds have the **edge of Wii U worlds**. Turn on **Endless worlds (beta)** in **Settings** to remove it: the console gets the world piece by piece and lets go of what is far away. The compass points to the start of the world from any piece. New worlds are made with ManyWorlds.
+- Prefer normal Java worlds? Turn on **Plain Java worlds** in **Worlds**: no edge, no creature limits and Java's Nether. Your worlds are not deleted, but in a world you already play in, Nether portals may lead to another place.
 - **Name your server**: the name appears under *Join* on the Wii U.
 - Make a server **public** with one switch. It appears in a list on the PC and on the Wii U.
 - Join a public server from the Wii U **without having your own PC on**.
@@ -185,7 +186,7 @@ CraftLink U includes **[ManyWorlds](https://github.com/Muirfield/ManyWorlds), by
 
 - For example: `/mw create flatland 404 flat` and then `/mw tp flatland`.
 - **From the Wii U**, without typing: an operator on Java places a sign with `[World]` on the first line and the name of the world on the second. Anyone who touches it travels.
-- To give a world called `castle` its own Nether and End, create `castle_nether` (generator `nether`) and `castle_the_end` (generator `end`). A world without its own End uses the one of the server.
+- To give a world called `castle` its own Nether and End, create `castle_nether` (generator `nether`) and `castle_the_end` (generator `end`).
 - Players on the same console travel together, and the inventory is the same in every world.
 
 ## NPCs
@@ -286,9 +287,13 @@ The parts made for CraftLink U are in one plugin, `CraftLink.jar`. It is free to
 | `/craftlink <option> on` or `off` | Changes one option and saves it |
 | `/craftlink reload` | Reads `config.yml` again |
 | `/craftlink skin <player> <Java name or MineSkin link>` | Chooses how Java players see that Wii U skin |
+| `/skin <Java name or MineSkin link>` | Everyone: how Java players see you. Also from the Wii U, with L + R + Up |
+| `/skin wiiu <1-6>` | Everyone: which of the console's own skins Wii U players see on you |
+| `/skin off` | Forgets both |
 
 | Option | What it is |
 |---|---|
+| `wiiu-world` | Everything about Wii U worlds: with `off`, worlds are plain Java ones. Change it with the server stopped, on the **Worlds** page |
 | `border` | The edge of the world. A Wii U cannot see what is beyond it, unless endless worlds are on in the program |
 | `mob-limits` | As many creatures as on the console |
 | `login` | Passwords for Java players. Only from the server console |
@@ -296,13 +301,15 @@ The parts made for CraftLink U are in one plugin, `CraftLink.jar`. It is free to
 | `popups`, `item-names` | Java messages, and names of items and creatures, on the Wii U |
 | `chat` | The whole chat, for whoever plays alone on their Wii U |
 | `wiiu-tag` | "Wii U" above the name |
-| `skins` | Wii U skins on Java |
+| `skins` | Skins on Java and on the Wii U |
 | `signs`, `portals`, `split-screen` | World signs, portals of extra worlds, and players on one console travelling together |
 
-**About skins:** the console tells the server the number of the skin, not the picture, and Java only shows skins signed by Mojang. That is why someone has to choose once:
+**About skins:** the console tells the server the number of the skin, not the picture, and Java only shows skins signed by Mojang. That is why someone has to choose once. The easy way is that each player writes `/skin <Java name>`. An operator can also do it for a Wii U skin:
 1. When a Wii U player joins with a new skin, the server console shows its number.
 2. Type `/craftlink skin Juan Notch` to use the skin of a Java account. For the exact skin, upload its picture yourself to [MineSkin](https://mineskin.org) and use the link.
-3. It is saved for that skin, so everyone who wears it looks the same.
+3. It is saved for that skin, so everyone who wears it looks the same. What a player chose with `/skin` goes first.
+
+The Wii U cannot show the picture of a Java skin: Java players look like one of the skins of the console, and with `/skin wiiu <1-6>` they choose which one.
 
 ## Security and privacy
 - The Wii U has no Java account, so the server uses `online-mode=false` and does not check Java accounts. **Java login**, on by default, protects names instead:
@@ -329,9 +336,10 @@ The parts made for CraftLink U are in one plugin, `CraftLink.jar`. It is free to
 - **The Wii U plugin:** when the SD card is in the PC, the app compares the plugin on it with the original and tells you if it is old, damaged or changed. **Install** puts the original back.
   - Each release lists the SHA-256 of both files, so you can check your download.
   - This cannot stop people from changing the plugin on their own console. That is why the server checks every player itself.
-- When an operator chooses a skin, the server asks Mojang or MineSkin for it. It does not send anything about the Wii U player.
+- When someone chooses a skin, the server asks Mojang or MineSkin for it. It does not send anything about the Wii U player.
+- The app does not record the network traffic of the Wii U. While you play it only notes the port numbers that the console uses to join, and erases them when it closes.
 - When it opens, the app asks GitHub for the latest version number. It sends nothing about you or your server.
-- Only download CraftLink U from this page.
+- Only download CraftLink U from this page. The `.exe` has no paid signature, so Windows may warn you: compare its SHA-256 with the one of the release before you open it.
 
 ## Found a problem?
 In **Console**, press **Copy report** and paste it in [Issues](../../issues). It leaves out IPs and names, but have a look at it first.
@@ -343,7 +351,7 @@ In **Console**, press **Copy report** and paste it in [Issues](../../issues). It
 - **[superBAR](plugins/superBAR)**: GPL-3.0 or later.
 - **[EconomyAPI](plugins/EconomyAPI)**: GPL-3.0 or later.
 - **[FactionsPro](plugins/FactionsPro)**: a Java version of FactionsPro. The original has no license text, so ask its authors before you share it.
-- **[PurePerms](plugins/PurePerms)** and **[PureChat](plugins/PureChat)**: Java versions of the plugins by 64FF00. The originals have no license text, so ask their author before you share them.
+- **[PurePerms](plugins/PurePerms)** and **[PureChat](plugins/PureChat)**: Java versions of the plugins by 64FF00. GPL-3.0, like the originals.
 
 **Closed source:** everything made for CraftLink U: the translator inside `CraftLinkU.exe`, the PC app, the Wii U plugin and `CraftLink.jar`, the server plugin. They are free to use, but their source code is not published. These are the reasons:
 

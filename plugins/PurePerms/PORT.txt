@@ -1,7 +1,7 @@
 PurePerms for Java (Paper 1.12.2) - what is different from the original
 Original: PurePerms 1.3.7 for PocketMine-MP, by 64FF00 and ProjectInfinity (https://github.com/PurePlugins/PurePerms).
 Java version made in December 2026 for CraftLink U. All the code was written again in Java. The original authors do not maintain it.
-This copy of the original came without a license text: ask its authors before you publish or share this version.
+License: GPL-3.0, like the original (https://github.com/poggit-orphanage/PurePerms). See LICENSE.
 
 The same: groups with parents, a default group, permissions for groups and players, one by one or by worlds, groups.yml and players.yml, and the commands.
 

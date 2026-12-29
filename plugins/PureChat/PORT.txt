@@ -1,7 +1,7 @@
 PureChat for Java (Paper 1.12.2) - what is different from the original
 Original: PureChat 1.4.0 for PocketMine-MP, by 64FF00 (https://github.com/PurePlugins/PureChat).
 Java version made in December 2026 for CraftLink U. All the code was written again in Java. The original author does not maintain it.
-This copy of the original came without a license text: ask its author before you publish or share this version.
+License: GPL-3.0, like the original (https://github.com/poggit-orphanage/PureChat). See LICENSE.
 
 The same: a format for the chat and another for the name of each group, by worlds too, the tags, and the commands. It needs PurePerms.
 

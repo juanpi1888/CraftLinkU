@@ -22,11 +22,12 @@ source code is inside the .jar. None of the restrictions above apply to it.
 EconomyAPI.jar is a modified version of EconomyAPI, by onebone, under GPL-3.0-or-later:
 you may use, change and share it under that license. Its source code is inside the
 .jar. None of the restrictions above apply to it.
-FactionsPro.jar (by Tethered_, updated by DayKoala and Dorad), PurePerms.jar (by
-64FF00, with ProjectInfinity) and PureChat.jar (by 64FF00) are Java versions of those
-plugins. The originals came without a license text: their rights belong to their
-authors, and this document gives you none over them. Their source code is inside
-each .jar.
+FactionsPro.jar (by Tethered_, updated by DayKoala and Dorad) is a Java version of that
+plugin. The original came without a license text: its rights belong to its authors, and
+this document gives you none over it. Its source code is inside the .jar.
+PurePerms.jar (by 64FF00, with ProjectInfinity) and PureChat.jar (by 64FF00) are modified
+versions of those plugins, under GPL-3.0: you may use, change and share them under that
+license. Their source code is inside each .jar. None of the restrictions above apply to them.
 Other third-party components keep their own licenses.
 
 NO WARRANTY

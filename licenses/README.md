@@ -14,7 +14,7 @@ CraftLink U is closed source, except for the server plugins by other authors (`M
 | [superBAR](https://github.com/ifera-mc/superBAR), by FaigerSYS, JackMD, Java version | `superBAR.jar` | GPL-3.0-or-later |
 | [EconomyAPI](https://github.com/onebone/EconomyS), by onebone, Java version | `EconomyAPI.jar` | GPL-3.0-or-later |
 | FactionsPro, by Tethered_, DayKoala, Dorad, Java version | `FactionsPro.jar` | The original has no license text |
-| PurePerms and PureChat, by 64FF00 (PurePerms also ProjectInfinity), Java versions | `PurePerms.jar`, `PureChat.jar` | The originals have no license text |
+| PurePerms and PureChat, by 64FF00 (PurePerms also ProjectInfinity), Java versions | `PurePerms.jar`, `PureChat.jar` | GPL-3.0 |
 | Python, Tcl/Tk, customtkinter, darkdetect, packaging, pycryptodome | `CraftLinkU.exe` | in this folder |
 
 ## ManyWorlds
@@ -38,7 +38,7 @@ The source code is also in [plugins/NPC](../plugins/NPC).
 `FactionsPro.jar` is a Java (Paper 1.12.2) version of FactionsPro 0.3, the PocketMine-MP plugin by Tethered_, updated by DayKoala and Dorad, written again in Java in December 2026. The original came without a license text: ask its authors before you share it. The changes (`PORT.txt`) and its source code are inside the `.jar`. The source code is also in [plugins/FactionsPro](../plugins/FactionsPro).
 
 ## PurePerms and PureChat
-`PurePerms.jar` and `PureChat.jar` are Java (Paper 1.12.2) versions of PurePerms 1.3.7 and PureChat 1.4.0, the PocketMine-MP plugins by 64FF00 (PurePerms also names ProjectInfinity), written again in Java in December 2026. The originals came without a license text: their rights belong to their author. Ask 64FF00 before you share these versions. The changes (`PORT.txt`) and the source code are inside each `.jar`. It is also in [plugins/PurePerms](../plugins/PurePerms) and [plugins/PureChat](../plugins/PureChat).
+`PurePerms.jar` and `PureChat.jar` are Java (Paper 1.12.2) versions of PurePerms 1.3.7 and PureChat 1.4.0, the PocketMine-MP plugins by 64FF00 (PurePerms also names ProjectInfinity), written again in Java in December 2026. You may use, change and share them under the GPL-3.0, like the originals ([PurePerms](https://github.com/poggit-orphanage/PurePerms), [PureChat](https://github.com/poggit-orphanage/PureChat)). The license, the changes (`PORT.txt`) and the source code are inside each `.jar`. It is also in [plugins/PurePerms](../plugins/PurePerms) and [plugins/PureChat](../plugins/PureChat).
 
 ## superBAR
 `superBAR.jar` is a Java (Paper 1.12.2) version of superBAR 2.0.0, the PocketMine-MP plugin by FaigerSYS, updated by JackMD, written again in Java in

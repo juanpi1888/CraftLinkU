@@ -8,4 +8,4 @@ The original PureChat is a PocketMine-MP plugin by **64FF00**. It needs [PurePer
 
 To build it: `python build.py <server folder> [output folder]`. You need a JDK and a Paper 1.12.2 server that has been started once, with `PurePerms.jar` in its `plugins` folder.
 
-The original came without a license text. Ask its author before you publish or share this version.
+License: [GPL-3.0](LICENSE), like the [original](https://github.com/poggit-orphanage/PureChat).
