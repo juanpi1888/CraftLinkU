@@ -4,7 +4,7 @@
 
 ![The same two players in the same world, seen from Minecraft Java and from Minecraft: Wii U Edition](docs/cover.png)
 
-### ⬇️ [Download CraftLinkU.exe](../../releases/latest)
+### ⬇️ [Download CraftLinkU.zip](../../releases/latest)
 
 > **Beta.** On a real Wii U the game has frozen while joining a world. The latest version changes one possible cause, but the fix is not confirmed yet. Back up anything you care about first.
 
@@ -16,7 +16,7 @@
 |---|---|---|
 | Windows | 10 or 11, 64-bit | Yes |
 | Java | **8 or newer, 64-bit**. For Bedrock players: **21 or newer** | **Yes** |
-| Python | 3.14 | **No.** CraftLink U is written in Python, and the `.exe` already carries its own copy |
+| Python | 3.14 | **No.** CraftLink U is written in Python, and the download already carries its own copy |
 | Paper server | 1.12.2 | No. The app creates a server for you, or takes you to the official download |
 | Wii U | With [Aroma](https://aroma.foryour.cafe) and an SD card | Yes |
 | Minecraft: Wii U Edition | Your own copy | Yes |
@@ -26,7 +26,7 @@
 If you want a single Java version that covers everything, choose Java 21 (64-bit).
 
 ## Quick start
-1. Open `CraftLinkU.exe`. Windows may warn you, because the program is not signed.
+1. Extract the whole `CraftLinkU.zip` to a folder and open `CraftLinkU.exe` inside it. Keep the files together. Windows may warn you, because the program is not signed.
 2. In **Home**, create a server or choose the folder of yours. **Download Paper** gets Paper 1.12.2 from its official site. In **Settings** you can give your server a name for the Wii U, up to 10 letters.
 3. In **Wii U**, install the plugin on the SD card.
 4. Back in **Home**, press **Play**. If Windows asks about the firewall, allow it.
@@ -338,7 +338,7 @@ The Wii U cannot show the picture of a Java skin: Java players look like one of 
 - When someone chooses a skin, the server asks Mojang or MineSkin for it. It does not send anything about the Wii U player.
 - The app does not record the network traffic of the Wii U. While you play it only notes the port numbers that the console uses to join, and erases them when it closes.
 - When it opens, the app asks GitHub for the latest version number. It sends nothing about you or your server.
-- Only download CraftLink U from this page. The `.exe` has no paid signature, so Windows may warn you: compare its SHA-256 with the one of the release before you open it.
+- Only download CraftLink U from this page. The program has no paid signature, so Windows may warn you: compare the SHA-256 of the `.zip` with the one of the release before you open it. Up to 3.3.0 it was a single `.exe` that unpacked itself, and Microsoft Defender flagged it as `Wacatac.B!ml`. Since 3.3.1 it is a normal folder, with nothing hidden inside the `.exe`.
 
 ## Found a problem?
 In **Console**, press **Copy report** and paste it in [Issues](../../issues). It leaves out IPs and names, but have a look at it first.
@@ -352,7 +352,7 @@ In **Console**, press **Copy report** and paste it in [Issues](../../issues). It
 - **[FactionsPro](plugins/FactionsPro)**: a Java version of FactionsPro. The original has no license text, so ask its authors before you share it.
 - **[PurePerms](plugins/PurePerms)** and **[PureChat](plugins/PureChat)**: Java versions of the plugins by 64FF00. GPL-3.0, like the originals.
 
-**Closed source:** everything made for CraftLink U: the translator inside `CraftLinkU.exe`, the PC app, the Wii U plugin and `CraftLink.jar`, the server plugin. They are free to use, but their source code is not published. These are the reasons:
+**Closed source:** everything made for CraftLink U: the translator inside the app, the PC app, the Wii U plugin and `CraftLink.jar`, the server plugin. They are free to use, but their source code is not published. These are the reasons:
 
 - **To protect players.** The project knows in detail how a Wii U joins a game and what it accepts. Publishing that would make it easier to build tools that attack consoles or other people's servers.
 - **To avoid altered copies.** A copy with something harmful inside could look just like this one. There is one official download: this page.

@@ -15,7 +15,7 @@ CraftLink U is closed source, except for the server plugins by other authors (`M
 | [EconomyAPI](https://github.com/onebone/EconomyS), by onebone, Java version | `EconomyAPI.jar` | GPL-3.0-or-later |
 | FactionsPro, by Tethered_, DayKoala, Dorad, Java version | `FactionsPro.jar` | The original has no license text |
 | PurePerms and PureChat, by 64FF00 (PurePerms also ProjectInfinity), Java versions | `PurePerms.jar`, `PureChat.jar` | GPL-3.0 |
-| Python, Tcl/Tk, customtkinter, darkdetect, packaging, pycryptodome | `CraftLinkU.exe` | in this folder |
+| Python, Tcl/Tk, customtkinter, darkdetect, packaging, pycryptodome | `CraftLinkU.zip` | in this folder |
 
 ## ManyWorlds
 `ManyWorlds.jar` is a Java (Paper 1.12.2) version of ManyWorlds 2.1.0, the PocketMine-MP plugin by Alejandro Liu (aliuly), translated from PHP
