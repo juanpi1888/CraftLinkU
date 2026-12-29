@@ -1,0 +1,48 @@
+name: EconomyAPI
+main: economyapi.EconomyAPI
+version: "2.0.9-java1"
+description: "Money for the players. Java version of EconomyAPI (EconomyS) by onebone, for Java and Wii U players"
+authors: [onebone, CraftLink U]
+softdepend: [CraftLink]
+commands:
+  mymoney:
+    description: Shows your money
+    usage: /mymoney
+    aliases: [money, dinero, vitorias]
+  pay:
+    description: Gives some of your money to another player
+    usage: /pay <player> <amount>
+    aliases: [pagar]
+  seemoney:
+    description: Shows the money of a player
+    usage: /seemoney <player>
+    aliases: [seewins]
+  topmoney:
+    description: The richest players
+    usage: "/topmoney [page]"
+    aliases: [topvitorias]
+  mystatus:
+    description: How much of all the money is yours
+    usage: /mystatus
+    aliases: [statusw]
+  givemoney:
+    description: Gives money to a player
+    usage: /givemoney <player> <amount>
+    aliases: [givewins]
+  takemoney:
+    description: Takes money from a player
+    usage: /takemoney <player> <amount>
+    aliases: [takewins]
+  setmoney:
+    description: Sets the money of a player
+    usage: /setmoney <player> <amount>
+    aliases: [setarwins]
+permissions:
+  economyapi.command.mymoney: {default: true}
+  economyapi.command.pay: {default: true}
+  economyapi.command.seemoney: {default: true}
+  economyapi.command.topmoney: {default: true}
+  economyapi.command.mystatus: {default: true}
+  economyapi.command.givemoney: {default: op}
+  economyapi.command.takemoney: {default: op}
+  economyapi.command.setmoney: {default: op}

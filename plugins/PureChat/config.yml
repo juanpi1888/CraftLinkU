@@ -1,0 +1,28 @@
+# PureChat by 64FF00. Java version made for CraftLink U. After a change: /ppreload
+# For color: &0-&9 and &a-&f. &l bold, &m strikethrough, &n underline, &o italic, &k magic, &r normal
+# {display_name} name, {msg} message, {prefix} and {suffix} those of /setprefix and /setsuffix, {world} world,
+# {faction} "[Name] " if the player has a faction, {fac_name} only its name, {fac_rank} ** leader, * officer (FactionsPro)
+# The nametag has room for 16 letters before the name and 16 after it, counting the colors as 2. It is seen in Java: the Wii U only draws plain names.
+
+# Language of the messages: es, en, pt, or auto (the one of each player's game)
+language: auto
+
+# true: each world can have its own formats
+enable-multiworld-chat: false
+
+# false: the names over the heads stay as they are
+nametags: true
+
+groups:
+  Guest:
+    chat: "{prefix}<{display_name}{suffix}> {msg}"
+    nametag: "{prefix}{faction}{display_name}{suffix}"
+  Admin:
+    chat: "{prefix}&c[Admin]&r <{display_name}{suffix}> {msg}"
+    nametag: "{prefix}&c[Admin]&r {faction}{display_name}{suffix}"
+  Owner:
+    chat: "{prefix}&a[Owner]&r <{display_name}{suffix}> {msg}"
+    nametag: "{prefix}&a[Owner]&r {faction}{display_name}{suffix}"
+  OP:
+    chat: "{prefix}&9[OP]&r <{display_name}{suffix}> {msg}"
+    nametag: "{prefix}&9[OP]&r {faction}{display_name}{suffix}"

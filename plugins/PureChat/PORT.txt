@@ -1,0 +1,15 @@
+PureChat for Java (Paper 1.12.2) - what is different from the original
+Original: PureChat 1.4.0 for PocketMine-MP, by 64FF00 (https://github.com/PurePlugins/PureChat).
+Java version made in December 2026 for CraftLink U. All the code was written again in Java. The original author does not maintain it.
+This copy of the original came without a license text: ask its author before you publish or share this version.
+
+The same: a format for the chat and another for the name of each group, by worlds too, the tags, and the commands. It needs PurePerms.
+
+Different:
+- The formats that it brings look like Minecraft: <Name> message, with the group before it. The old ones still work.
+- The messages of the commands are in Spanish, English or Portuguese, like the game of each player.
+- In Java the name over the head is made with a team of the scoreboard: 16 letters before and 16 after. If a player is already in a team of
+  something else, it is left alone. The Wii U only draws the plain name, but it sees the chat with the groups and the colors.
+- What a player writes, or a prefix, cannot pretend to be a tag. The symbol of the colors is removed if they have no permission.
+- /setprefix off and /setsuffix off remove it. With several words the spaces stay ({BLANK} also works), and at most 24 letters.
+- New tag {faction}. XeviousPE-Factions does not exist in Java. The private chat of FactionsPro is still private.

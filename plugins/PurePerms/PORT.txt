@@ -1,0 +1,21 @@
+PurePerms for Java (Paper 1.12.2) - what is different from the original
+Original: PurePerms 1.3.7 for PocketMine-MP, by 64FF00 and ProjectInfinity (https://github.com/PurePlugins/PurePerms).
+Java version made in December 2026 for CraftLink U. All the code was written again in Java. The original authors do not maintain it.
+This copy of the original came without a license text: ask its authors before you publish or share this version.
+
+The same: groups with parents, a default group, permissions for groups and players, one by one or by worlds, groups.yml and players.yml, and the commands.
+
+Different:
+- The messages look like those of Minecraft, and are in Spanish, English or Portuguese, like the game of each player.
+- Nobody can give more than they have. In the original, whoever could use /setuperm could give "*" to themselves, or put their group under OP.
+  The groups of superadmin-ranks are only changed from the console, with any command, not only with /setgroup.
+- A player has the permissions of the group only after writing the password of CraftLink.
+- An operator keeps everything: a permission with "-" does not affect operators.
+- "something.*" gives all the permissions that begin like that. "*" gives the same as an operator has.
+- With worlds, what a world gives is added to the general. In the original it replaced it.
+- /usrinfo does not show the IP of the player.
+- The default group cannot be removed, and a group cannot be its own parent through another one.
+- /ppsudo (a second password, off in the original) is not here: CraftLink already has passwords.
+- MySQL is not here.
+- players.yml only keeps who has something of their own. The rest are in the default group.
+For other plugins: PurePerms.getInstance().getGroup(player), getGroups(), getNode(player, node), setNode(player, node, value), and the event PPGroupChangedEvent.

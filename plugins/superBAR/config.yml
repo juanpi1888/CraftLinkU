@@ -1,0 +1,62 @@
+# superBAR config. Plugin by FaigerSYS, updated by JackMD. Java version made for CraftLink U.
+# After changing something here: /sb reload
+
+# HUD format. It looks like a scoreboard of Minecraft: plain and white. For color use & or the original symbol. \n is a new line.
+hud-format: "Información\nJugador: %NICK%\nEn línea: %ONLINE%/%MAX_ONLINE%\nMundo: %LEVEL%\nPosición: %X% %Y% %Z%\nBajas: %KILLS%\nHora: %TIME%"
+# %NICK% - name of player
+# %MONEY% - player's money (needs EconomyAPI, or Vault and an economy plugin)
+# %ITEM_ID% / %ITEM_META% - ID and damage of the item in hand
+# %FACTION% - player's faction (needs FactionsPro, or another plugin that provides it: see PORT.txt)
+# %TIME% - time
+# %ONLINE% / %MAX_ONLINE% - players now on the server, and the most it admits
+# %X% / %Y% / %Z% - coordinates of player
+# %IP% - IP of player. Only if show-ip is true
+# %PP_GROUP% - permission group of player (needs PurePerms, or Vault and another permissions plugin)
+# %TAG% - name that the others see
+# %LOAD% - load of server (0-100) / %TPS% - TPS of server
+# %KILLS% / %DEATHS% - player's kills and deaths
+# %LEVEL% - name of player's world
+# %GT% / %AGT% - time of this session / total time of the game
+
+# Where it is drawn on the Wii U. The first line is the title. It hides by itself when a window or a menu is open:
+#   top-left     top      top-right
+#   left         center   right        <- right: at the right side, in the middle
+#   bottom-left  bottom   bottom-right
+position: "right"
+
+# Two players on one Wii U: how the screen is split. auto, horizontal (one above the other) or vertical (side by side). Each one has their own HUD
+split-screen: "auto"
+
+# false: Wii U players do not see the HUD
+wiiu: true
+
+# Type of HUD in Java: sidebar (at the right side, in the middle), popup or tip (over the hotbar: the lines go one after another), or bossbar (at the top, one bar for each line)
+type: "sidebar"
+
+# Whether each player sees the HUD on joining. Everyone can change it with /sb on and /sb off
+default-enabled: true
+
+# The level of the HUD shift, in spaces. 30: to the right. -30: to the left. Only in Java, with popup or tip
+hud-shift-level: 0
+
+# Only for bossbar. Color and style of the bars: pink, blue, red, green, yellow, purple, white / solid, segmented_6, segmented_10, segmented_12, segmented_20
+bar-color: "white"
+bar-style: "solid"
+
+# What goes between two lines over the hotbar
+separator: "  "
+
+# Every how many ticks it is updated (20 = 1 second). At most 40, or the text over the hotbar would blink
+timer: 20
+
+# Time format, for %TIME%. H hours, i minutes, s seconds, d day, m month, Y year
+time-format: "H:i"
+
+# What %FACTION% says if the player has none
+no-faction: "-"
+
+# Timezone, for %TIME%. false: the one of the computer. Example: "America/New_York"
+timezone: false
+
+# true: %IP% shows the IP of the player. Careful if you record videos
+show-ip: false

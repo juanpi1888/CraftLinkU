@@ -1,0 +1,27 @@
+# FactionsPro - settings. Restart the server after changing them.
+
+# Factions
+max-name-length: 10
+max-players: 15
+ally-limit: 3
+only-leader-and-officers-invite: true
+# Names that nobody can use
+banned-names: [admin, staff, owner, builder, op, console, server]
+
+# Land. Each faction has one area: 15, 30, 60 or 120 blocks wide
+officers-can-claim: false
+# true: a stronger faction can take the land of another one with /f overclaim
+overclaim: false
+
+# Power. A faction has the starting power, plus this for each other member and each ally, plus the power of its members
+starting-power: 60
+power-per-member: 50
+power-per-ally: 100
+# The most power of a player: 1 more for each player defeated, 1 less for each time another player defeats them
+max-player-power: 5
+
+# The faction goes before the name of each player, over the head and in the list of players
+name-tag: true
+
+# Language of the messages: auto (the one of each player's game), es, en or pt
+language: auto

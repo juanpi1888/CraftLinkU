@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How CraftLink U works</title>
+<meta name="description" content="How Minecraft: Wii U Edition and Minecraft Java came to play in the same world.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light;--cielo:#8fd0f5;--tinta:#13261a;--hierba:#5fb548;--hierba2:#3f8a30;--tierra:#7a4f2e;--tierra2:#5c3a20;--wii:#0a7fb0;--sol:#ffd34d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+.b{padding:clamp(36px,6vw,76px) max(5vw,18px)}
+.c{max-width:1080px;margin:0 auto}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.05;margin:0 0 14px;max-width:15em;font-weight:800}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.12;margin:0 0 12px;font-weight:800}
+h3{font-size:20px;margin:0 0 4px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+header{background:linear-gradient(#5fb4ea,#bfe6fb);padding-bottom:0}
+header p{font-size:19px}
+#escena{display:block;width:100%;height:auto;margin-top:18px;max-height:440px}
+.ir{display:inline-block;background:var(--tinta);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:6px}
+.tierra{background:var(--tierra2);color:#fff}
+.botones{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+button{font:inherit;font-weight:700;min-height:46px;padding:8px 18px;border:0;border-radius:6px;background:#8a5f3c;color:#fff;cursor:pointer}
+button[aria-pressed=true]{background:var(--sol);color:#2b1c05}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.paso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.paso div{background:#3d2614;border-radius:8px;padding:18px}
+.paso b{display:block;color:var(--sol);margin-bottom:4px}
+.capas{counter-reset:c}.capas li{counter-increment:c}.capas h3::before{content:counter(c) ". "}
+.piezas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:26px}
+ol{list-style:none;padding:0;margin:26px 0 0}
+li{display:grid;grid-template-columns:13em minmax(0,1fr);gap:20px;padding:18px 0;border-top:2px solid #b9ddb0}
+li p{margin:0}
+.verde{background:#e4f5de}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+img{max-width:100%;height:auto;border-radius:8px;display:block}
+.noche{background:#0e2230;color:#fff}
+ul{padding-left:1.2em;margin:0}
+ul li{display:list-item;border:0;padding:4px 0}
+footer{background:#091722;color:#c9d8e2;font-size:15px}
+@media(max-width:720px){.paso,.piezas,.dos{grid-template-columns:minmax(0,1fr)}li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.dato{animation:va 5s linear infinite}.dato.v{animation-direction:reverse}@keyframes va{from{transform:translateX(0)}to{transform:translateX(330px)}}}
+</style>
+</head>
+<body>
+<header class="b"><div class="c">
+<h1>Two Minecrafts that could not talk, in the same world</h1>
+<p>Minecraft: Wii U Edition and Minecraft Java were never made to play together. CraftLink U sits between them and tells each one what the other is saying.</p>
+<a class="ir" href="#prueba">See it translate</a>
+</div>
+<svg id="escena" viewBox="0 0 1200 400" role="img" aria-label="A Java island and a Wii U island joined by a bridge of blocks with data travelling across it"></svg>
+</header>
+
+<section class="b tierra" id="prueba"><div class="c">
+<h2>Do something in the game and follow the message</h2>
+<p>Everything that happens in a world travels as small messages. Choose an action:</p>
+<div class="botones" id="botones"></div>
+<div class="paso" aria-live="polite"><div><b id="t1"></b><span id="p1"></span></div><div><b>CraftLink U</b><span id="p2"></span></div><div><b id="t3"></b><span id="p3"></span></div></div>
+</div></section>
+
+<section class="b"><div class="c">
+<h2>Eleven layers, from the console to the internet</h2>
+<p>Each layer solves one problem and hands the result to the next one.</p>
+<ol class="capas">
+<li><h3>The console plugin</h3><p>It runs inside Minecraft on the Wii U. It makes the server appear as one more game under “Join” and draws the server list on top of the game.</p></li>
+<li><h3>Joining the game</h3><p>The console believes it is talking to another Wii U. Every answer has to arrive in the right order and in the form it expects, or you get an error code.</p></li>
+<li><h3>The connection</h3><p>Messages get lost on the way, more so over the internet. This layer checks what arrived and repeats what did not.</p></li>
+<li><h3>The translator</h3><p>It has two faces. To the console it is a Wii U game; to the server it is a Java player. It says to each one what the other means.</p></li>
+<li><h3>The world</h3><p>The land around the player is rebuilt in the form the console understands and sent piece by piece. A plugin gives worlds the console's edge.</p></li>
+<li><h3>Blocks and items</h3><p>A table says what each thing is called in the other game. What the Wii U does not have is replaced by something similar.</p></li>
+<li><h3>Players and creatures</h3><p>Walking, turning, hitting and holding an item are separate messages, and each game divides them in its own way.</p></li>
+<li><h3>Chests, crafting and trading</h3><p>Every click has to be confirmed by both sides, so nothing is duplicated or lost.</p></li>
+<li><h3>Sound and effects</h3><p>Java's sounds and particles are matched to the closest ones on the console, in the same place.</p></li>
+<li><h3>Limits</h3><p>The console has little memory. Creatures and players are limited, and it is not sent what it does not need.</p></li>
+<li><h3>The public list</h3><p>A server can be shared with everybody. Players come in through a tunnel, so the list does not show the owner's home IP.</p></li>
+</ol>
+</div></section>
+
+<section class="b verde"><div class="c">
+<h2>The road to getting in</h2>
+<ol>
+<li><h3>Listening</h3><p>First came learning how the console talks in a normal game between two Wii U consoles: what it says when it joins, walks or opens a chest.</p></li>
+<li><h3>Appearing in the list</h3><p>The Wii U only shows friends' games. The first success was seeing “PaperMC” there as one more.</p></li>
+<li><h3>Hitting the errors</h3><p>Pressing “Join” gave one error code after another. Each one told us how far the conversation had got.</p></li>
+<li><h3>An empty world</h3><p>One day the console got in, but there was nothing under its feet. The connection worked; the land still had to be translated.</p></li>
+<li><h3>The savanna</h3><p>Then the Java world appeared on the Wii U: ground, trees and a savanna.</p></li>
+<li><h3>Everything else</h3><p>Chests, creatures, sounds, particles, portals and several players at once came next.</p></li>
+</ol>
+</div></section>
+
+<section class="b noche"><div class="c dos">
+<div><h2>Playing with people outside</h2><p>Whoever runs a server can make it public. It appears in a list on the PC and on the Wii U.</p><p>Wii U players who join a public server do not need their own PC on. Operators cannot join from outside. Java players use a password, which makes life harder for bots; Wii U players join directly.</p><p>The list is in English and shows 8 servers per page. The console only keeps in memory the page you are looking at.</p></div>
+<img src="wiiu-list.png" width="854" height="480" alt="The server list on the Wii U, with buttons to connect">
+</div></section>
+
+<section class="b"><div class="c dos">
+<div><h2>What you need</h2><ul>
+<li>Windows 10 or 11, 64-bit.</li>
+<li>Java 8 or newer, 64-bit. For Bedrock players, Java 21 or newer.</li>
+<li>Bedrock (beta): versions 26.40 to 26.71, on the same network.</li>
+<li>A Wii U with Aroma and your own copy of the game.</li>
+<li>You do not need to install Python: the program is written in it and already includes it.</li>
+</ul></div>
+<img src="play.png" width="1020" height="678" alt="The CraftLink U window on the PC">
+</div></section>
+
+<section class="b tierra"><div class="c">
+<h2>What is open and what is closed?</h2><p>The Java versions of plugins by other authors, ManyWorlds, NPC, superBAR, EconomyAPI, FactionsPro, PurePerms and PureChat, are open source. What was made for CraftLink U, the translator, the PC app, the Wii U plugin and the CraftLink server plugin, is closed source, for these reasons:</p><ul>
+<li><b>To protect players.</b> The project knows in detail how a Wii U joins a game. Publishing that would make it easier to attack consoles or other people's servers.</li>
+<li><b>To avoid altered copies.</b> A copy with something harmful inside could look just like this one.</li>
+<li><b>To keep the public list healthy.</b> The code would make it easier to flood it with fake servers.</li>
+</ul><p>Closed source does not make a program perfectly safe. That is why this page explains what each part does.</p>
+</div></section>
+
+<section class="b verde"><div class="c">
+<h2>It is still a beta</h2><ul>
+<li>On a real Wii U the game has frozen while joining.</li>
+<li>A real Wii U froze when the villager window opened. Since 2.8.0 it no longer does.</li>
+<li>Enchanting, the anvil and the beacon work in simulated tests, but have not been seen on a console yet.</li>
+<li>Playing with up to four people on one console is also being tested.</li>
+</ul>
+</div></section>
+
+<footer class="b"><div class="c"><p>Made by juanpi1888 with Claude, Anthropic's AI model.</p><p>CraftLink U is free. The server plugins by other authors are open source; the rest is closed source. This page explains the idea, not the code.</p><p>Fan project, not affiliated with Nintendo, Mojang or Microsoft. It does not include the game.</p></div></footer>
+
+<script>
+{
+const A=[
+ ["Place a block","Wii U","“I am placing stone here.”","Finds the same stone in Java and works out the position.","Java","The server places it and everybody sees it."],
+ ["Turn your head","Java","“I am looking up.”","Separates the turn of the head from the turn of the body, as the console expects.","Wii U","The character raises its head without breaking its neck."],
+ ["Hear a sound","Java","“There is an explosion here.”","Looks for the console's equivalent sound.","Wii U","You hear it, and you see its particles."],
+ ["Open a chest","Wii U","“I am opening this chest.”","Asks Java what is inside and translates each item.","Wii U","It shows the same things a Java player sees."]];
+const $=i=>document.getElementById(i),B=$("botones");
+const ver=n=>{const a=A[n];$("t1").textContent=a[1];$("p1").textContent=a[2];$("p2").textContent=a[3];$("t3").textContent=a[4];$("p3").textContent=a[5];[...B.children].forEach((b,i)=>b.setAttribute("aria-pressed",i===n))};
+A.forEach((a,i)=>{const b=document.createElement("button");b.type="button";b.textContent=a[0];b.onclick=()=>ver(i);B.append(b)});ver(0);
+
+const T=40,r=(x,y,w,h,f,k="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${k}/>`;
+const cubo=(x,y,a,b)=>r(x,y,T,T,a)+r(x,y+T-7,T,7,b)+r(x+T-7,y,7,T,b)+r(x+6,y+8,8,8,b);
+const suelo=(x0,cols)=>cols.map((h,i)=>{let s="",x=x0+i*T;for(let j=0;j<h;j++){const y=240+j*T;s+=j?cubo(x,y,"#7a4f2e","#5c3a20"):cubo(x,y,"#7a4f2e","#5c3a20")+r(x,y,T,14,"#5fb548")+r(x+8,y+14,10,6,"#5fb548")}return s}).join("");
+const nube=(x,y)=>r(x,y,150,26,"#fff")+r(x+30,y-22,80,22,"#fff");
+const arbol=(x,h,h2)=>r(x+30,130,20,110,"#6b4426")+r(x-10,70,100,70,h)+r(x+10,40,60,30,h)+r(x+50,70,40,70,h2)+r(x-10,126,100,14,h2);
+const persona=(x,ropa,ropa2)=>r(x+4,152,32,32,"#e0a77c")+r(x+4,152,32,10,"#4b2e1a")+r(x+10,168,6,5,"#26364a")+r(x+24,168,6,5,"#26364a")+r(x+4,184,32,32,ropa)+r(x+28,184,8,32,ropa2)+r(x+6,216,28,24,"#2f3f73");
+let p="";for(let x=440;x<760;x+=T)p+=r(x,240,T-2,20,"#c08a4e")+r(x,254,T-2,6,"#8f6132");
+p+=r(440,200,320,6,"#8f6132");for(const x of[440,520,600,680,752])p+=r(x,200,8,40,"#8f6132");
+const datos=[["#13261a",222,0,0],["#13261a",222,-1.7,0],["#13261a",222,-3.3,0],["#0a7fb0",180,-.8,1],["#0a7fb0",180,-2.5,1],["#0a7fb0",180,-4.2,1]].map(d=>`<g class="dato${d[3]?" v":""}" style="animation-delay:${d[2]}s">${r(428,d[1],14,14,d[0])}</g>`).join("");
+$("escena").innerHTML=r(1040,20,70,70,"#ffd34d")+nube(150,60)+nube(560,50)+nube(840,110)
+ +suelo(0,[4,4,4,4,4,4,4,3,3,2,1])+suelo(760,[1,2,3,3,4,4,4,4,4,4,4])
+ +arbol(60,"#3f8a30","#2f6d24")+arbol(1010,"#7da832","#5f8424")
+ +persona(330,"#2aa6a0","#1d7f7a")+persona(830,"#e9eef2","#b9c6cf")
+ +r(200,186,80,54,"#8c8c8c")+r(200,228,80,12,"#6b6b6b")+r(212,196,44,8,"#2b2b2b")+r(262,196,8,8,"#7dff6a")+r(212,212,44,8,"#2b2b2b")+r(262,212,8,8,"#7dff6a")
+ +`<rect x="890" y="190" width="104" height="50" rx="12" fill="#26323b"/>`+r(912,198,60,34,"#8fd0f5")+r(912,222,60,10,"#5fb548")+`<circle cx="901" cy="210" r="5" fill="#8b9aa5"/><circle cx="983" cy="210" r="5" fill="#8b9aa5"/>`
+ +p+datos+`<g font-family="Segoe UI,system-ui,sans-serif" font-weight="800" font-size="26" fill="#fff" text-anchor="middle"><text x="200" y="340">Java</text><text x="1000" y="340">Wii U</text></g><text x="600" y="310" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-weight="800" font-size="26" fill="#13261a">CraftLink U</text>`;
+}
+</script>
+</body>
+</html>

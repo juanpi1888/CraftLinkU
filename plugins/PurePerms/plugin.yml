@@ -1,0 +1,44 @@
+name: PurePerms
+main: pureperms.PurePerms
+version: "1.3.7-java1"
+description: "Groups and permissions. Java version of PurePerms by 64FF00 and ProjectInfinity, for Java and Wii U players"
+authors: [64FF00, ProjectInfinity, CraftLink U]
+softdepend: [CraftLink]
+commands:
+  addgroup: {description: "Adds a new group", usage: "/addgroup <group>"}
+  addparent: {description: "A group gets everything that another one has", usage: "/addparent <group> <parent>"}
+  defgroup: {description: "Sets the group of the new players", usage: "/defgroup <group> [world]"}
+  fperms: {description: "Lists the permissions of a plugin", usage: "/fperms <plugin> [page]"}
+  groups: {description: "Lists all the groups", usage: "/groups"}
+  grpinfo: {description: "Shows a group", usage: "/grpinfo <group> [world]"}
+  listgperms: {description: "Lists the permissions of a group", usage: "/listgperms <group> [page] [world]"}
+  listuperms: {description: "Lists the permissions of a player", usage: "/listuperms <player> [page] [world]"}
+  ppinfo: {description: "Shows the version and the authors of PurePerms", usage: "/ppinfo"}
+  ppreload: {description: "Reads the files of PurePerms again", usage: "/ppreload"}
+  rmgroup: {description: "Removes a group", usage: "/rmgroup <group>"}
+  rmparent: {description: "Removes a parent of a group", usage: "/rmparent <group> <parent>"}
+  setgperm: {description: "Gives a permission to a group", usage: "/setgperm <group> <permission> [world]"}
+  setgroup: {description: "Changes the group of a player", usage: "/setgroup <player> <group> [world]"}
+  setuperm: {description: "Gives a permission to a player", usage: "/setuperm <player> <permission> [world]"}
+  unsetgperm: {description: "Takes a permission from a group", usage: "/unsetgperm <group> <permission> [world]"}
+  unsetuperm: {description: "Takes a permission from a player", usage: "/unsetuperm <player> <permission> [world]"}
+  usrinfo: {description: "Shows the group of a player", usage: "/usrinfo <player> [world]"}
+permissions:
+  pperms.command.ppinfo: {default: true}
+  pperms.command.addgroup: {default: op}
+  pperms.command.addparent: {default: op}
+  pperms.command.defgroup: {default: op}
+  pperms.command.fperms: {default: op}
+  pperms.command.groups: {default: op}
+  pperms.command.grpinfo: {default: op}
+  pperms.command.listgperms: {default: op}
+  pperms.command.listuperms: {default: op}
+  pperms.command.ppreload: {default: op}
+  pperms.command.rmgroup: {default: op}
+  pperms.command.rmparent: {default: op}
+  pperms.command.setgperm: {default: op}
+  pperms.command.setgroup: {default: op}
+  pperms.command.setuperm: {default: op}
+  pperms.command.unsetgperm: {default: op}
+  pperms.command.unsetuperm: {default: op}
+  pperms.command.usrinfo: {default: op}

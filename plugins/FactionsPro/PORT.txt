@@ -1,0 +1,23 @@
+FactionsPro for Java (Paper 1.12.2) - what is different from the original
+Original: FactionsPro for PocketMine-MP (API 2.0.0), by Tethered_, updated by DayKoala and by Dorad (version 0.3).
+Java version made in December 2026 for CraftLink U. All the code was written again in Java. The original authors do not maintain it.
+This copy of the original came without a license text: ask its authors before you publish or share this version.
+
+The same: factions with a leader, officers and members, invitations, one area of land, allies, enemies, wars of 2 minutes, homes and public homes,
+power, private chat, allies chat, the map, the rankings, the commands of the operators, and the price in power of each size of land.
+
+Different:
+- The messages look like those of Minecraft, and are in Spanish, English or Portuguese, like the game of each player.
+- Land is protected where the block is. The original looked at where the player stood, so it could be broken from outside, in any world.
+  Buckets, chests, fire, paintings, item frames and armor stands are protected too, and pistons, water and lava do not go in from outside. Explosions still break it: the members get a warning, as before.
+- Claiming does not leave snow blocks. The edges are drawn with particles for a few seconds.
+- The power of a faction is worked out from its members and allies. In the original it could grow without end by making and breaking alliances, and a new
+  faction could not claim anything: the 60 points that its settings mentioned were never given.
+- The bank of the faction works (/f money, deposit, withdraw, pay). The original had it hidden under strange names because it failed. It needs EconomyAPI.
+  When a faction is deleted, its leader gets that money.
+- Private chat only reaches players who have already written their password.
+- /f desc <text> instead of waiting for a chat message. /f enemy again makes peace.
+- Removed: the check of hoppers and the wear of armor (they fixed faults of PocketMine), /f mdrop (its items did nothing) and the code that asked other servers.
+- factions.yml instead of a database: the original put names straight into its SQL.
+On the Wii U: /f map says which lands are near, instead of drawing them. The console needs the CraftLink U plugin 5.6 or newer to write and to read the answers.
+- No extra message when a member joins, leaves or dies: Minecraft already says it to everybody. If the death messages are turned off, the members still get theirs.

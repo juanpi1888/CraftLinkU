@@ -1,0 +1,52 @@
+# The groups of the server. Permissions: "minecraft.command.kick" gives it, "-minecraft.command.kick" takes it away,
+# "minecraft.command.*" gives all that begin like that, and "*" gives everything. After a change: /ppreload
+# Careful: with execute, summon, setblock, fill, function, blockdata, entitydata or op, someone could become an operator. Give those only to people you trust
+Guest:
+  alias: gst
+  isDefault: true
+  inheritance: []
+  permissions:
+  - minecraft.command.list
+  - pperms.command.ppinfo
+Admin:
+  alias: adm
+  inheritance: [Guest]
+  permissions:
+  - minecraft.command.gamemode
+  - minecraft.command.give
+  - minecraft.command.kick
+  - minecraft.command.say
+  - minecraft.command.teleport
+  - minecraft.command.time
+  - minecraft.command.tp
+Owner:
+  alias: owr
+  inheritance: [Admin]
+  permissions:
+  - minecraft.command.ban
+  - minecraft.command.ban-ip
+  - minecraft.command.banlist
+  - minecraft.command.clear
+  - minecraft.command.difficulty
+  - minecraft.command.effect
+  - minecraft.command.enchant
+  - minecraft.command.pardon
+  - minecraft.command.pardon-ip
+  - minecraft.command.playsound
+  - minecraft.command.seed
+  - minecraft.command.setworldspawn
+  - minecraft.command.spawnpoint
+  - minecraft.command.spreadplayers
+  - minecraft.command.title
+  - minecraft.command.toggledownfall
+  - minecraft.command.weather
+  - minecraft.command.whitelist
+  - minecraft.command.worldborder
+  - minecraft.command.xp
+  - pchat.*
+  - pperms.command.*
+OP:
+  alias: op
+  inheritance: []
+  permissions:
+  - '*'

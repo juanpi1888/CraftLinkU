@@ -1,0 +1,16 @@
+EconomyAPI for Java (Paper 1.12.2) - what is different from the original
+Original: EconomyAPI 2.0.9, part of EconomyS, for PocketMine-MP. Copyright (C) 2013-2015 onebone. License: GPL-3.0-or-later (see LICENSE).
+Java version made in December 2026 for CraftLink U. All the code was written again in Java. onebone does not maintain it.
+
+The same: the commands and their permissions, the starting money, the most money, and the file Money.yml (one from PocketMine also works).
+
+Different:
+- The messages look like those of Minecraft, and are in Spanish, English or Portuguese, like the game of each player. There is no /setlang.
+- The names that this copy gave to the commands (/pagar, /vitorias, /seewins...) also work, next to the usual ones.
+- Amounts only admit digits, with up to 2 decimals: nothing negative, "NaN" or "1e9". They are kept as whole cents, so nothing is lost by rounding.
+- If the one who receives cannot have more money, nothing is taken from the one who pays.
+- Player names have to be complete, so that the money does not go to somebody else.
+- It does not look for updates: the original sent the version and language of the server over the internet, without encryption.
+- Only files: no MySQL. The debt and bank events, which nothing used, are not here.
+- Money is saved 10 seconds after it changes, and when the server stops.
+For other plugins: EconomyAPI.getInstance(), with myMoney, addMoney, reduceMoney, setMoney and the event MoneyEvent. Main thread only.

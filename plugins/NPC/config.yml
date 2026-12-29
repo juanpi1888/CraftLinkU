@@ -1,0 +1,20 @@
+# NPC - settings. Restart the server after changing them.
+
+# Language of the messages: es, en or pt (pt is the one of the original plugin)
+language: es
+
+# From how many blocks they are seen
+distance: 48
+wiiu-distance: 32
+
+# A Wii U only writes one line over the head of a character. The other lines go on a sign that only the Wii U players see.
+wiiu-signs: true
+
+# The right click also runs the commands, like the hit
+right-click: true
+
+# Shortest time between two clicks, in milliseconds
+click-delay: 300
+
+# For {date} and {hh:mm:ss}. Empty: the one of this computer. For example: America/Bogota
+timezone: ""

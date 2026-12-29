@@ -1,0 +1,33 @@
+name: superBAR
+main: superbar.SuperBar
+version: 2.0.0-java2
+description: "Just good and customizable HUD. Java version of superBAR by FaigerSYS, for Java and Wii U players"
+authors: [FaigerSYS, JackMD, CraftLink U]
+website: https://github.com/ifera-mc/superBAR
+softdepend: [CraftLink, Vault, EconomyAPI, PurePerms]
+commands:
+  superbar:
+    description: superBAR command
+    aliases: [sb, supbar, sbar]
+permissions:
+  superbar:
+    description: Use all features (commands and other) of superBAR
+    default: op
+  superbar.use:
+    description: Use HUD (You can see HUD)
+    default: true
+  superbar.cmd:
+    description: Use superBAR commands
+    default: true
+  superbar.help:
+    description: Use superBAR help
+    default: true
+  superbar.switch:
+    description: Enable/Disable HUD for you
+    default: true
+  superbar.change:
+    description: Change settings via command
+    default: op
+  superbar.reload:
+    description: Reload settings
+    default: op

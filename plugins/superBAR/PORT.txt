@@ -1,0 +1,20 @@
+superBAR for Java - what is different from the original
+Original: superBAR 2.0.0 for PocketMine-MP, by FaigerSYS, updated by JackMD. https://github.com/ifera-mc/superBAR (GPL-3.0-or-later)
+Java version for Paper 1.12.2, made in December 2026 for CraftLink U. All the code was written again in Java.
+
+The same: the commands (/sb, on, off, set, change, reload, help), the permissions, the variables and the settings.
+
+Different:
+- Java has one line over the hotbar: the lines go one after another. "tip" and "popup" are the same place.
+  There are also "bossbar" and "sidebar": the list at the right side, in the middle. It starts with "sidebar".
+- On the Wii U the CraftLink U plugin of the console draws it, not the game, wherever "position" says. Each player of a split screen has their own.
+  It hides when a window is open, and nothing is sent if the text has not changed.
+- It looks like a scoreboard of Minecraft, plain and white, and its messages like those of Minecraft, in Spanish, English or Portuguese.
+- The text it starts with is another one.
+- %MONEY% and %PP_GROUP% come from EconomyAPI and PurePerms (the Java versions), or from Vault. groups.yml has those groups.
+- %KILLS%, %DEATHS%, %GT% and %AGT% need no other plugin: Java already counts them.
+- %IP% needs show-ip: true.
+- /sb off lasts until the player leaves. In the original, dying turned the HUD on again.
+- Colors can also be written with &, because the original symbol cannot be typed in Java.
+- Addons were PHP files. Now another plugin adds variables, or changes these ones, from its own onEnable:
+    superbar.SuperBar.variable("%FACTION%", player -> "text");

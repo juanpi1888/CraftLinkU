@@ -1,0 +1,34 @@
+CraftLink U - End user license
+Copyright (c) 2026 CraftLink U. All rights reserved.
+
+You may download and use CraftLink U for free, and show it in videos or streams.
+Without the author's written permission you may not sell it, re-upload it or
+distribute modified versions; share the link to the official page instead.
+The source code is not published, except for the server plugins by other authors named below.
+
+EXCEPTION
+The Wii U plugin (CraftLinkU.wps) contains libwups and libfunctionpatcher, licensed
+under LGPL-3.0. Their license prevails for those parts: you may modify them, relink
+the plugin with your version and reverse engineer it to debug such modifications.
+ManyWorlds.jar is a modified version of ManyWorlds, Copyright (C) 2015 Alejandro Liu
+(aliuly), under GPL-2.0-or-later: you may use, change and share it under that license.
+Its source code is inside the .jar. None of the restrictions above apply to it.
+NPC.jar is a Java version of NPC v1, by D4yv1d. The original came without a license
+text: its rights belong to its author, and this document gives you none over it. Its
+source code is inside the .jar.
+superBAR.jar is a modified version of superBAR, by FaigerSYS, updated by JackMD,
+under GPL-3.0-or-later: you may use, change and share it under that license. Its
+source code is inside the .jar. None of the restrictions above apply to it.
+EconomyAPI.jar is a modified version of EconomyAPI, by onebone, under GPL-3.0-or-later:
+you may use, change and share it under that license. Its source code is inside the
+.jar. None of the restrictions above apply to it.
+FactionsPro.jar (by Tethered_, updated by DayKoala and Dorad), PurePerms.jar (by
+64FF00, with ProjectInfinity) and PureChat.jar (by 64FF00) are Java versions of those
+plugins. The originals came without a license text: their rights belong to their
+authors, and this document gives you none over them. Their source code is inside
+each .jar.
+Other third-party components keep their own licenses.
+
+NO WARRANTY
+Provided "as is", without warranty of any kind. The author is not liable for any
+damage or data loss.

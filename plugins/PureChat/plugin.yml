@@ -1,0 +1,18 @@
+name: PureChat
+main: purechat.PureChat
+version: "1.4.0-java1"
+description: "The group of each player in the chat and over the head. Java version of PureChat by 64FF00, for Java and Wii U players"
+authors: [64FF00, CraftLink U]
+depend: [PurePerms]
+softdepend: [CraftLink, FactionsPro]
+commands:
+  setformat: {description: "Changes how a group looks in the chat", usage: "/setformat <group> <world|global> <format>"}
+  setnametag: {description: "Changes how the names of a group look", usage: "/setnametag <group> <world|global> <format>"}
+  setprefix: {description: "Puts something before your name", usage: "/setprefix <prefix|off>"}
+  setsuffix: {description: "Puts something after your name", usage: "/setsuffix <suffix|off>"}
+permissions:
+  pchat.command.setformat: {default: op}
+  pchat.command.setnametag: {default: op}
+  pchat.command.setprefix: {default: op}
+  pchat.command.setsuffix: {default: op}
+  pchat.coloredMessages: {description: "Write with colors in the chat: &a, &l...", default: op}

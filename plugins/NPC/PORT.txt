@@ -1,0 +1,23 @@
+NPC for Java (Paper 1.12.2) - what is different from the original
+Original: NPC v1 for PocketMine-MP (API 2.0.0), by D4yv1d.
+Java version made in December 2026 for CraftLink U. All the code was written again in Java. D4yv1d does not maintain it.
+The original came without a license text: ask D4yv1d before you publish or share this version.
+
+The same: /npc add human|floating|text <world> <text>, /npc addcmd <command>, /npc list-entitys, /sudo (/rca), {n} for a new line,
+the bone that removes an NPC, {player} in the commands, the messages, the sounds, and these variables:
+  {o} players online   {tps}   {c} players in the world of the NPC   {date}   {hh:mm:ss}   {top1} {top2} {top3} the richest players (human only)
+
+Different:
+- /sudo needs permission (operators). In the original anybody could use it, also to give themselves operator.
+- Removing with a bone also needs the npc.command permission.
+- NPCs are not entities of the world: the game of each player draws them. They use almost no server time and cannot be hurt or pushed.
+  They are saved in npcs.yml.
+- The variables are looked at once a second, not 20 times, and only when somebody is near. The richest players, once a minute.
+- The money comes from Vault instead of EconomyAPI.
+- Colors can also be written with &, because the original symbol cannot be typed in Java. {line} is the same as {n}.
+- The right click also runs the commands (right-click in config.yml), and there is a short wait between clicks.
+- Messages in Spanish, English or Portuguese (language in config.yml).
+- "popups" are the line over the hotbar.
+On the Wii U: the first line of a human goes over its head, with colors and up to 15 letters. The others, on a sign in front of it, up to 4
+of 15 letters. Floating texts are signs with the item over them, up to 8 lines. Looking at an NPC shows its whole text with colors
+if the console has the CraftLink U plugin 5.5 or newer.

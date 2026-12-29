@@ -1,0 +1,16 @@
+# EconomyAPI - settings. Restart the server after changing them.
+
+# What goes before every amount
+monetary-unit: "$"
+
+# Money of a player who joins for the first time
+default-money: 1000
+
+# The most that somebody can have
+max-money: 9999999999
+
+# Whether operators are in /topmoney
+add-op-at-rank: true
+
+# Language of the messages: auto (the one of each player's game), es, en or pt
+language: auto

@@ -1,0 +1,18 @@
+name: FactionsPro
+main: factionspro.FactionsPro
+version: "0.3-java1"
+description: "Factions with their own land, allies and enemies. Java version of FactionsPro by Tethered_, for Java and Wii U players"
+authors: [Tethered_, DayKoala, Dorad, CraftLink U]
+softdepend: [CraftLink, EconomyAPI, superBAR]
+commands:
+  f:
+    description: Factions. Use /f help
+    usage: /f help
+    aliases: [faction, factions, ps]
+permissions:
+  f.command:
+    description: Use /f
+    default: true
+  f.admin:
+    description: "Use /f addstrto, addppower, addmaxppower, forceunclaim and forcedelete"
+    default: op
