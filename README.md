@@ -202,7 +202,7 @@ CraftLink U includes a Java version of **NPC v1, by D4yv1d**: floating texts, wi
 
 - For example: `/npc add floating world &eCastle{n}&fHit me to go`, then `/npc addcmd mw tp {player} castle`, and hit it.
 - `{n}` is a new line, and `&a`, `&c`... are colors. These change on their own: `{o}` (players online), `{c}` (players in `<world>`), `{tps}`, `{date}`, `{hh:mm:ss}`, and `{top1}`, `{top2}` and `{top3}` (the richest players).
-- **On the Wii U**, floating texts are signs with the item over them, which only Wii U players see: up to 8 lines of 15 letters. Looking at one also shows its whole text with colors, drawn by the CraftLink U plugin for Aroma.
+- **On the Wii U**, floating texts are signs with the item over them, which only Wii U players see: up to 8 lines of 15 letters, with their colors. A color takes the room of 2 letters, so a line of 14 or 15 letters is shown without it. Looking at one also shows its whole text with colors, drawn by the CraftLink U plugin for Aroma.
 - Settings: `plugins/NPC/config.yml`. The messages can be in Spanish, English or Portuguese.
 
 ## Messages and names on the Wii U
@@ -217,7 +217,7 @@ What Java shows in the middle of the screen is also seen on the console: titles,
 
 Whoever plays alone on their console sees the whole chat and can write in it. It needs version 5.6 or newer of the CraftLink U plugin for Aroma, and a GamePad, Pro Controller or Classic Controller.
 
-- **L + R + Up** opens a keyboard on the screen. Use the touch screen, or the buttons: A types, B deletes, X is shift, Y is a space, + sends and - closes.
+- Touch the **Chat** button, at the top right of the GamePad screen, to open a keyboard (plugin 5.9 or newer). Controllers without a screen use **L + R + Up**. Type with the touch screen, or the buttons: A types, B deletes, X is shift, Y is a space, + sends and - closes.
 - Only the last 5 messages are kept, and they fade after 10 seconds. The PC only sends those, so a busy chat does not slow the console down.
 - In split screen there is no chat or keyboard. To turn it off: `/craftlink chat off`.
 
@@ -232,7 +232,7 @@ CraftLink U includes a Java version of **[superBAR](https://github.com/ifera-mc/
 - Nothing is sent or painted again if the text has not changed.
 
 ## Money and factions
-CraftLink U includes Java versions of two PocketMine-MP plugins. Their messages look like those of Minecraft, in Spanish, English or Portuguese, like the game of each player. On the Wii U, write the commands with the keyboard of the chat (**L + R + Up**).
+CraftLink U includes Java versions of two PocketMine-MP plugins. Their messages look like those of Minecraft, in Spanish, English or Portuguese, like the game of each player. On the Wii U, write the commands with the keyboard of the chat (the **Chat** button of the GamePad).
 
 **Money, with [EconomyAPI](https://github.com/onebone/EconomyS), by onebone.** Everybody starts with $1000.
 
@@ -286,7 +286,7 @@ The parts made for CraftLink U are in one plugin, `CraftLink.jar`. It is free to
 | `/craftlink <option> on` or `off` | Changes one option and saves it |
 | `/craftlink reload` | Reads `config.yml` again |
 | `/craftlink skin <player> <Java name or MineSkin link>` | Chooses how Java players see that Wii U skin |
-| `/skin <Java name or MineSkin link>` | Everyone: how Java players see you. Also from the Wii U, with L + R + Up |
+| `/skin <Java name or MineSkin link>` | Everyone: how Java players see you. Also from the Wii U, in the chat |
 | `/skin wiiu <1-6>` | Everyone: which of the console's own skins Wii U players see on you |
 | `/skin off` | Forgets both |
 

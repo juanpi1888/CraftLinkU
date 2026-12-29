@@ -186,7 +186,7 @@ final class NPC {
             if (k == 0) k = n;
         }
         String a = write(l.subList(0, k)), b = write(l.subList(k, l.size()));
-        return new String[] {colors ? a : ChatColor.stripColor(a), b};
+        return new String[] {a, b};
     }
 
     static String tag(String line, List<String> rest) {
@@ -197,19 +197,27 @@ final class NPC {
         return RAW + (t[0].isEmpty() ? "NPC" : t[0]) + " ";   // the space: the console does not draw who is called like one of its players
     }
 
+    /** The lines with their colors. A color takes the room of two letters on the console, unless then the text would not fit. */
     static List<String> sign(List<String> lines, int most) {
+        List<String> r = sign(lines, true);
+        if (r.size() > most) r = sign(lines, false);
+        return r.size() > most ? new ArrayList<>(r.subList(0, most)) : r;
+    }
+
+    private static List<String> sign(List<String> lines, boolean colors) {
         List<String> r = new ArrayList<>();
         for (String s : lines) {
             List<String> l = letters(s);
+            boolean wide = colors && l.size() > WIDE;   // it is cut anyway: with room for its color in every piece
             if (l.isEmpty()) r.add("");
             while (!l.isEmpty()) {
-                String[] t = cut(l, false);
+                String[] t = cut(l, wide);
                 r.add(t[0]);
                 l = letters(t[1]);
             }
         }
         while (!r.isEmpty() && r.get(r.size() - 1).isEmpty()) r.remove(r.size() - 1);
-        return r.size() > most ? new ArrayList<>(r.subList(0, most)) : r;
+        return r;
     }
 
     /** Name and sign that the console should have now. */

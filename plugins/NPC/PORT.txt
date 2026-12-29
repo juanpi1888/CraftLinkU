@@ -19,6 +19,6 @@ Different:
 - The right click also runs the commands (right-click in config.yml), and there is a short wait between clicks.
 - Messages in Spanish, English or Portuguese (language in config.yml).
 - "popups" are the line over the hotbar.
-On the Wii U: floating texts are signs with the item over them, up to 8 lines. In old humans, the first line goes over its head, with colors and up to 15 letters. The others, on a sign in front of it, up to 4
+On the Wii U: floating texts are signs with the item over them, up to 8 lines, with their colors when they fit. In old humans, the first line goes over its head, with colors and up to 15 letters. The others, on a sign in front of it, up to 4
 of 15 letters. Looking at an NPC shows its whole text with colors
 if the console has the CraftLink U plugin 5.5 or newer.
