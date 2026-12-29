@@ -1,6 +1,6 @@
 name: FactionsPro
 main: factionspro.FactionsPro
-version: "0.3-java1"
+version: "0.3-java2"
 description: "Factions with their own land, allies and enemies. Java version of FactionsPro by Tethered_, for Java and Wii U players"
 authors: [Tethered_, DayKoala, Dorad, CraftLink U]
 softdepend: [CraftLink, EconomyAPI, superBAR]

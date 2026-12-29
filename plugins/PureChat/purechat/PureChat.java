@@ -73,7 +73,7 @@ public final class PureChat extends JavaPlugin implements Listener, TabExecutor 
             y.set("broken", true);
         }
         config = y;
-        words = new Words(y.getString("language"));
+        words = new Words(y.getString("messages-language", "en"));
     }
 
     private boolean save() {

@@ -5,7 +5,7 @@ import java.util.*;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 
-/** The messages, written like those of Minecraft, in the language of each player's game. */
+/** The messages, written like those of Minecraft. In English, unless config.yml says another language. */
 final class Words {
     private static final List<String> LANGUAGES = Arrays.asList("es", "en", "pt");
     private static final Map<String, String[]> ALL = new HashMap<>();

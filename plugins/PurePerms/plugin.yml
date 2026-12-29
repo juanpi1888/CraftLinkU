@@ -1,6 +1,6 @@
 name: PurePerms
 main: pureperms.PurePerms
-version: "1.3.7-java1"
+version: "1.3.7-java2"
 description: "Groups and permissions. Java version of PurePerms by 64FF00 and ProjectInfinity, for Java and Wii U players"
 authors: [64FF00, ProjectInfinity, CraftLink U]
 softdepend: [CraftLink]

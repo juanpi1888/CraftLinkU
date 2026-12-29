@@ -1,6 +1,6 @@
 name: EconomyAPI
 main: economyapi.EconomyAPI
-version: "2.0.9-java1"
+version: "2.0.9-java2"
 description: "Money for the players. Java version of EconomyAPI (EconomyS) by onebone, for Java and Wii U players"
 authors: [onebone, CraftLink U]
 softdepend: [CraftLink]

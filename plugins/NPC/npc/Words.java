@@ -30,6 +30,6 @@ final class Words {
         put("in-game", "Solo se puede usar dentro del juego.", "Only inside the game.", "Somente dentro do jogo.");
     }
     private final int i;
-    Words(String language) { i = Math.max(0, LANGUAGES.indexOf(String.valueOf(language).toLowerCase(Locale.ROOT))); }
+    Words(String language) { int k = LANGUAGES.indexOf(String.valueOf(language).toLowerCase(Locale.ROOT)); i = k < 0 ? 1 : k; }
     String get(String k, Object... a) { String t = ALL.get(k)[i]; return a.length == 0 ? t : String.format(t, a); }
 }

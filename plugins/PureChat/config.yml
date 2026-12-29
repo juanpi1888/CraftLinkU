@@ -4,8 +4,8 @@
 # {faction} "[Name] " if the player has a faction, {fac_name} only its name, {fac_rank} ** leader, * officer (FactionsPro)
 # The nametag has room for 16 letters before the name and 16 after it, counting the colors as 2. It is seen in Java: the Wii U only draws plain names.
 
-# Language of the messages: es, en, pt, or auto (the one of each player's game)
-language: auto
+# Language of the messages: en, es, pt, or auto (the one of each player's game)
+messages-language: en
 
 # true: each world can have its own formats
 enable-multiworld-chat: false

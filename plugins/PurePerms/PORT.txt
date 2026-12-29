@@ -6,7 +6,7 @@ License: GPL-3.0, like the original (https://github.com/poggit-orphanage/PurePer
 The same: groups with parents, a default group, permissions for groups and players, one by one or by worlds, groups.yml and players.yml, and the commands.
 
 Different:
-- The messages look like those of Minecraft, and are in Spanish, English or Portuguese, like the game of each player.
+- The messages look like those of Minecraft, and are in English (messages-language in config.yml changes it to Spanish or Portuguese).
 - Nobody can give more than they have. In the original, whoever could use /setuperm could give "*" to themselves, or put their group under OP.
   The groups of superadmin-ranks are only changed from the console, with any command, not only with /setgroup.
 - A player has the permissions of the group only after writing the password of CraftLink.

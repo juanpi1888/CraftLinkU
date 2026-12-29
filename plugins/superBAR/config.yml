@@ -2,7 +2,7 @@
 # After changing something here: /sb reload
 
 # HUD format. It looks like a scoreboard of Minecraft: plain and white. For color use & or the original symbol. \n is a new line.
-hud-format: "Información\nJugador: %NICK%\nEn línea: %ONLINE%/%MAX_ONLINE%\nMundo: %LEVEL%\nPosición: %X% %Y% %Z%\nBajas: %KILLS%\nHora: %TIME%"
+hud-format: "Information\nPlayer: %NICK%\nOnline: %ONLINE%/%MAX_ONLINE%\nWorld: %LEVEL%\nPosition: %X% %Y% %Z%\nKills: %KILLS%\nTime: %TIME%"
 # %NICK% - name of player
 # %MONEY% - player's money (needs EconomyAPI, or Vault and an economy plugin)
 # %ITEM_ID% / %ITEM_META% - ID and damage of the item in hand

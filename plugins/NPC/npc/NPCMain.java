@@ -42,7 +42,7 @@ public final class NPCMain extends JavaPlugin implements Listener, TabExecutor {
 
     @Override public void onEnable() {
         saveDefaultConfig();
-        words = new Words(getConfig().getString("language"));
+        words = new Words(getConfig().getString("messages-language", "en"));
         signs = getConfig().getBoolean("wiiu-signs");
         far[0] = Math.max(4, Math.min(128, getConfig().getDouble("distance")));
         far[1] = Math.max(4, Math.min(64, getConfig().getDouble("wiiu-distance")));

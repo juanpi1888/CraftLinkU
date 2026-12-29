@@ -26,7 +26,9 @@ final class Settings {
         "wiiu", "bar-color", "bar-style", "separator", "show-ip");
     private static final String[] OF_GROUPS = {"hud-format", "hud-shift-level", "type", "time-format"};
     private static final String DEFAULT = "%DEFAULT%";
-    private static final String OLD = "&6&lINFORMACIÓN\n&7Jugador: &f%NICK%\n&7En línea: &a%ONLINE%/%MAX_ONLINE%\n&7Mundo: &f%LEVEL%\n&7Posición: &f%X% %Y% %Z%\n&7Bajas: &c%KILLS%\n&7Hora: &f%TIME%";   // how it was in 2.0.0-java1
+    /** What came in config.yml before: 2.0.0-java1 and java2. */
+    private static final List<String> OLD = Arrays.asList("&6&lINFORMACIÓN\n&7Jugador: &f%NICK%\n&7En línea: &a%ONLINE%/%MAX_ONLINE%\n&7Mundo: &f%LEVEL%\n&7Posición: &f%X% %Y% %Z%\n&7Bajas: &c%KILLS%\n&7Hora: &f%TIME%",
+        "Información\nJugador: %NICK%\nEn línea: %ONLINE%/%MAX_ONLINE%\nMundo: %LEVEL%\nPosición: %X% %Y% %Z%\nBajas: %KILLS%\nHora: %TIME%");
 
     /** How the HUD is for the players of one group. */
     static final class Look {
@@ -64,7 +66,7 @@ final class Settings {
         File f = new File(bar.getDataFolder(), "config.yml");
         if (!f.exists()) bar.saveDefaultConfig();
         YamlConfiguration y = read(f);
-        if (OLD.equals(y.getString("hud-format"))) {   // nobody had changed it: it gets the new look
+        if (OLD.contains(y.getString("hud-format"))) {   // nobody had changed it: it gets the new look
             set(bar, "hud-format", YamlConfiguration.loadConfiguration(new java.io.InputStreamReader(bar.getResource("config.yml"), StandardCharsets.UTF_8)).getString("hud-format").replace("\n", "\\n"));
             y = read(f);
         }

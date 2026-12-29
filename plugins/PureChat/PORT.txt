@@ -7,7 +7,7 @@ The same: a format for the chat and another for the name of each group, by world
 
 Different:
 - The formats that it brings look like Minecraft: <Name> message, with the group before it. The old ones still work.
-- The messages of the commands are in Spanish, English or Portuguese, like the game of each player.
+- The messages of the commands are in English (messages-language in config.yml changes it to Spanish or Portuguese).
 - In Java the name over the head is made with a team of the scoreboard: 16 letters before and 16 after. If a player is already in a team of
   something else, it is left alone. The Wii U only draws the plain name, but it sees the chat with the groups and the colors.
 - What a player writes, or a prefix, cannot pretend to be a tag. The symbol of the colors is removed if they have no permission.

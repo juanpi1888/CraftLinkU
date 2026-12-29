@@ -52,7 +52,7 @@ public final class FactionsPro extends JavaPlugin implements TabExecutor {
 
     @Override public void onEnable() {
         saveDefaultConfig();
-        words = new Words(getConfig().getString("language"));
+        words = new Words(getConfig().getString("messages-language", "en"));
         longest = Math.max(2, Math.min(12, getConfig().getInt("max-name-length")));   // what fits in the name of a team
         store = new Store(getDataFolder());
         try { store.load(); } catch (IOException | InvalidConfigurationException x) {

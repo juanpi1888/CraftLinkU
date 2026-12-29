@@ -9,7 +9,7 @@ Different:
   There are also "bossbar" and "sidebar": the list at the right side, in the middle. It starts with "sidebar".
 - On the Wii U the CraftLink U plugin of the console draws it, not the game, wherever "position" says. Each player of a split screen has their own.
   It hides when a window is open, and nothing is sent if the text has not changed.
-- It looks like a scoreboard of Minecraft, plain and white, and its messages like those of Minecraft, in Spanish, English or Portuguese.
+- It looks like a scoreboard of Minecraft, plain and white, and its messages like those of Minecraft, in English.
 - The text it starts with is another one.
 - %MONEY% and %PP_GROUP% come from EconomyAPI and PurePerms (the Java versions), or from Vault. groups.yml has those groups.
 - %KILLS%, %DEATHS%, %GT% and %AGT% need no other plugin: Java already counts them.

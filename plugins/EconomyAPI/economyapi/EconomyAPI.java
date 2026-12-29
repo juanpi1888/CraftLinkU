@@ -46,7 +46,7 @@ public final class EconomyAPI extends JavaPlugin implements TabExecutor {
 
     @Override public void onEnable() {
         saveDefaultConfig();
-        words = new Words(getConfig().getString("language"));
+        words = new Words(getConfig().getString("messages-language", "en"));
         unit = getConfig().getString("monetary-unit", "$");
         most = Math.max(0, Math.min(LIMIT, Math.round(getConfig().getDouble("max-money") * 100)));
         first = Math.max(0, Math.min(most, Math.round(getConfig().getDouble("default-money") * 100)));

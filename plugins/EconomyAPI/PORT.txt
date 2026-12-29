@@ -5,7 +5,7 @@ Java version made in December 2026 for CraftLink U. All the code was written aga
 The same: the commands and their permissions, the starting money, the most money, and the file Money.yml (one from PocketMine also works).
 
 Different:
-- The messages look like those of Minecraft, and are in Spanish, English or Portuguese, like the game of each player. There is no /setlang.
+- The messages look like those of Minecraft, and are in English (messages-language in config.yml changes it to Spanish or Portuguese). There is no /setlang.
 - The names that this copy gave to the commands (/pagar, /vitorias, /seewins...) also work, next to the usual ones.
 - Amounts only admit digits, with up to 2 decimals: nothing negative, "NaN" or "1e9". They are kept as whole cents, so nothing is lost by rounding.
 - If the one who receives cannot have more money, nothing is taken from the one who pays.

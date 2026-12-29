@@ -12,5 +12,5 @@ max-money: 9999999999
 # Whether operators are in /topmoney
 add-op-at-rank: true
 
-# Language of the messages: auto (the one of each player's game), es, en or pt
-language: auto
+# Language of the messages: en, es, pt, or auto (the one of each player's game)
+messages-language: en

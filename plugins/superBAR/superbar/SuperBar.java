@@ -67,15 +67,11 @@ public final class SuperBar extends JavaPlugin implements Listener {
     @EventHandler(priority = EventPriority.MONITOR) public void join(PlayerJoinEvent e) { hud.add(e.getPlayer()); }
     @EventHandler(priority = EventPriority.MONITOR) public void quit(PlayerQuitEvent e) { hud.remove(e.getPlayer()); }
 
-    /** The messages look like those of Minecraft, in the language of each player's game: Spanish, English or Portuguese. */
-    private static String word(CommandSender s, String es, String en, String pt) {
-        String l = s instanceof Player ? String.valueOf(((Player) s).getLocale()).toLowerCase(Locale.ROOT) : "es";
-        return l.startsWith("es") ? es : l.startsWith("pt") ? pt : en;
-    }
-    private static boolean say(CommandSender s, String es, String en, String pt) { s.sendMessage(word(s, es, en, pt)); return true; }
-    private static boolean fail(CommandSender s, String es, String en, String pt) { s.sendMessage(ChatColor.RED + word(s, es, en, pt)); return true; }
+    /** The messages look like those of Minecraft. */
+    private static boolean say(CommandSender s, String text) { s.sendMessage(text); return true; }
+    private static boolean fail(CommandSender s, String text) { return say(s, ChatColor.RED + text); }
     private static boolean denied(CommandSender s) {
-        return fail(s, "No tienes permiso para usar este comando", "You do not have permission to use this command", "Você não tem permissão para usar este comando");
+        return fail(s, "You do not have permission to use this command");
     }
 
     @Override public boolean onCommand(CommandSender s, Command c, String label, String[] a) {
@@ -84,33 +80,33 @@ public final class SuperBar extends JavaPlugin implements Listener {
         switch (what) {
             case "help":
                 if (!may(s, "help")) return denied(s);
-                s.sendMessage(ChatColor.DARK_GREEN + word(s, "--- Ayuda de superBAR, de FaigerSYS ---", "--- Help of superBAR, by FaigerSYS ---", "--- Ajuda do superBAR, de FaigerSYS ---"));
-                say(s, "/sb on - muestra la información", "/sb on - shows the information", "/sb on - mostra a informação");
-                say(s, "/sb off - la oculta", "/sb off - hides it", "/sb off - oculta");
-                if (may(s, "change")) say(s, "/sb set <ajuste> <valor> - cambia un ajuste", "/sb set <setting> <value> - changes a setting", "/sb set <ajuste> <valor> - muda um ajuste");
-                if (may(s, "reload")) say(s, "/sb reload - vuelve a leer los ajustes", "/sb reload - reads the settings again", "/sb reload - lê os ajustes de novo");
+                s.sendMessage(ChatColor.DARK_GREEN + "--- Help of superBAR, by FaigerSYS ---");
+                say(s, "/sb on - shows the information");
+                say(s, "/sb off - hides it");
+                if (may(s, "change")) say(s, "/sb set <setting> <value> - changes a setting");
+                if (may(s, "reload")) say(s, "/sb reload - reads the settings again");
                 return true;
             case "reload":
                 if (!may(s, "reload")) return denied(s);
-                return !reload(s) || say(s, "Ajustes leídos", "Settings reloaded", "Ajustes lidos");
+                return !reload(s) || say(s, "Settings reloaded");
             case "enable": case "on": case "disable": case "off":
                 if (!may(s, "switch") || !may(s, "use")) return denied(s);
-                if (!(s instanceof Player)) return fail(s, "Solo los jugadores pueden usar este comando", "Only players can use this command", "Só jogadores podem usar este comando");
+                if (!(s instanceof Player)) return fail(s, "Only players can use this command");
                 boolean on = what.equals("enable") || what.equals("on");
                 hud.show((Player) s, on);
-                return on ? say(s, "Información visible", "Information shown", "Informação visível") : say(s, "Información oculta", "Information hidden", "Informação oculta");
+                return on ? say(s, "Information shown") : say(s, "Information hidden");
             case "set": case "change":
                 if (!may(s, "change")) return denied(s);
                 if (a.length < 3) {
-                    fail(s, "Uso: /sb set <ajuste> <valor>", "Usage: /sb set <setting> <value>", "Uso: /sb set <ajuste> <valor>");
+                    fail(s, "Usage: /sb set <setting> <value>");
                     s.sendMessage(String.join(", ", Settings.KEYS));
                     return true;
                 }
-                if (!Settings.KEYS.contains(a[1])) return fail(s, "No existe el ajuste " + a[1], "There is no setting called " + a[1], "O ajuste " + a[1] + " não existe");
+                if (!Settings.KEYS.contains(a[1])) return fail(s, "There is no setting called " + a[1]);
                 String v = String.join(" ", Arrays.copyOfRange(a, 2, a.length));
                 try { Settings.set(this, a[1], v); } catch (IOException x) { s.sendMessage(ChatColor.RED + x.getMessage()); return true; }
-                return !reload(s) || say(s, a[1] + " ahora es " + v, a[1] + " is now " + v, a[1] + " agora é " + v);
-            default: return fail(s, "Comando desconocido. Prueba /sb help", "Unknown command. Try /sb help", "Comando desconhecido. Tente /sb help");
+                return !reload(s) || say(s, a[1] + " is now " + v);
+            default: return fail(s, "Unknown command. Try /sb help");
         }
     }
 

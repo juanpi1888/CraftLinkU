@@ -1,6 +1,6 @@
 name: superBAR
 main: superbar.SuperBar
-version: 2.0.0-java2
+version: 2.0.0-java3
 description: "Just good and customizable HUD. Java version of superBAR by FaigerSYS, for Java and Wii U players"
 authors: [FaigerSYS, JackMD, CraftLink U]
 website: https://github.com/ifera-mc/superBAR

@@ -23,5 +23,5 @@ max-player-power: 5
 # The faction goes before the name of each player, over the head and in the list of players
 name-tag: true
 
-# Language of the messages: auto (the one of each player's game), es, en or pt
-language: auto
+# Language of the messages: en, es, pt, or auto (the one of each player's game)
+messages-language: en

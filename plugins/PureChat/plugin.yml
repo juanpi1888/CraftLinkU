@@ -1,6 +1,6 @@
 name: PureChat
 main: purechat.PureChat
-version: "1.4.0-java1"
+version: "1.4.0-java2"
 description: "The group of each player in the chat and over the head. Java version of PureChat by 64FF00, for Java and Wii U players"
 authors: [64FF00, CraftLink U]
 depend: [PurePerms]

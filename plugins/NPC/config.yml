@@ -1,7 +1,7 @@
 # NPC - settings. Restart the server after changing them.
 
-# Language of the messages: es, en or pt (pt is the one of the original plugin)
-language: es
+# Language of the messages: en, es or pt (pt is the one of the original plugin)
+messages-language: en
 
 # From how many blocks they are seen
 distance: 48

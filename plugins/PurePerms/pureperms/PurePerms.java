@@ -42,7 +42,7 @@ public final class PurePerms extends JavaPlugin implements Listener, TabExecutor
     @Override public void onEnable() {
         saveDefaultConfig();
         if (!new File(getDataFolder(), "groups.yml").exists()) saveResource("groups.yml", false);
-        words = new Words(getConfig().getString("language"));
+        words = new Words(getConfig().getString("messages-language", "en"));
         craftlink = Bukkit.getPluginManager().getPlugin("CraftLink");
         if (craftlink != null) try { logged = craftlink.getClass().getMethod("isLoggedIn", Player.class); } catch (NoSuchMethodException x) { craftlink = null; }
         try { store = new Store(getDataFolder()); } catch (IOException | InvalidConfigurationException x) {
@@ -266,7 +266,7 @@ public final class PurePerms extends JavaPlugin implements Listener, TabExecutor
                 try {
                     Store now = new Store(getDataFolder());
                     reloadConfig();
-                    words = new Words(getConfig().getString("language"));
+                    words = new Words(getConfig().getString("messages-language", "en"));
                     store = now;
                 } catch (IOException | InvalidConfigurationException x) { return !bad(s, "failed", String.valueOf(x.getMessage()).split("\n")[0]); }
                 Plugin chat = Bukkit.getPluginManager().getPlugin("PureChat");

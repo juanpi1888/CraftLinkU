@@ -1,8 +1,8 @@
 # PurePerms by 64FF00 and ProjectInfinity. Java version made for CraftLink U.
 # After changing something here or in groups.yml and players.yml: /ppreload
 
-# Language of the messages: es, en, pt, or auto (the one of each player's game)
-language: auto
+# Language of the messages: en, es, pt, or auto (the one of each player's game)
+messages-language: en
 
 # true: nobody can use /op while playing, only from the console of the server
 disable-op: true

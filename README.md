@@ -203,7 +203,7 @@ CraftLink U includes a Java version of **NPC v1, by D4yv1d**: floating texts, wi
 - For example: `/npc add floating world &eCastle{n}&fHit me to go`, then `/npc addcmd mw tp {player} castle`, and hit it.
 - `{n}` is a new line, and `&a`, `&c`... are colors. These change on their own: `{o}` (players online), `{c}` (players in `<world>`), `{tps}`, `{date}`, `{hh:mm:ss}`, and `{top1}`, `{top2}` and `{top3}` (the richest players).
 - **On the Wii U**, floating texts are signs with the item over them, which only Wii U players see: up to 8 lines of 15 letters, with their colors. A color takes the room of 2 letters, so a line of 14 or 15 letters is shown without it. Looking at one also shows its whole text with colors, drawn by the CraftLink U plugin for Aroma.
-- Settings: `plugins/NPC/config.yml`. The messages can be in Spanish, English or Portuguese.
+- Settings: `plugins/NPC/config.yml`. The messages are in English; `messages-language` changes them to Spanish or Portuguese.
 
 ## Messages and names on the Wii U
 What Java shows in the middle of the screen is also seen on the console: titles, subtitles and the line over the hotbar. The CraftLink U plugin for Aroma draws them, version 5.5 or newer.
@@ -232,7 +232,7 @@ CraftLink U includes a Java version of **[superBAR](https://github.com/ifera-mc/
 - Nothing is sent or painted again if the text has not changed.
 
 ## Money and factions
-CraftLink U includes Java versions of two PocketMine-MP plugins. Their messages look like those of Minecraft, in Spanish, English or Portuguese, like the game of each player. On the Wii U, write the commands with the keyboard of the chat (the **Chat** button of the GamePad).
+CraftLink U includes Java versions of two PocketMine-MP plugins. Their messages look like those of Minecraft, in English. `messages-language` in their `config.yml` changes them to Spanish or Portuguese. On the Wii U, write the commands with the keyboard of the chat (the **Chat** button of the GamePad).
 
 **Money, with [EconomyAPI](https://github.com/onebone/EconomyS), by onebone.** Everybody starts with $1000.
 

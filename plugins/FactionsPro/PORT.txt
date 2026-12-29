@@ -7,7 +7,7 @@ The same: factions with a leader, officers and members, invitations, one area of
 power, private chat, allies chat, the map, the rankings, the commands of the operators, and the price in power of each size of land.
 
 Different:
-- The messages look like those of Minecraft, and are in Spanish, English or Portuguese, like the game of each player.
+- The messages look like those of Minecraft, and are in English (messages-language in config.yml changes it to Spanish or Portuguese).
 - Land is protected where the block is. The original looked at where the player stood, so it could be broken from outside, in any world.
   Buckets, chests, fire, paintings, item frames and armor stands are protected too, and pistons, water and lava do not go in from outside. Explosions still break it: the members get a warning, as before.
 - Claiming does not leave snow blocks. The edges are drawn with particles for a few seconds.
