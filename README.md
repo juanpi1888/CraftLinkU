@@ -2,6 +2,10 @@
 
 **Minecraft: Wii U Edition and Minecraft Java 1.12.2 in the same world.**
 
+### ▶️ Video tutorial
+
+https://github.com/user-attachments/assets/645a619f-aedb-4999-97ed-dc53b24c386d
+
 ![The same two players in the same world, seen from Minecraft Java and from Minecraft: Wii U Edition](docs/cover.png)
 
 ### ⬇️ [Download CraftLinkU.zip](../../releases/latest)
@@ -331,6 +335,7 @@ The Wii U cannot show the picture of a Java skin: Java players look like one of 
   - The limits are wide on purpose, so that lag does not get honest players removed. Small cheats can go unnoticed.
   - To turn off a single check, edit `plugins/CraftLink/config.yml` and type `/craftlink reload`.
 - Operators **cannot join through the public list**, only from home.
+- **Wii U players cannot be made operators.** `/op` with the name of a Wii U player is refused, in the game and in the server console. If one was already an operator before 3.3.2, type `deop <player>` in the console.
 - The list does not show the owner's home IP.
 - **The Wii U plugin:** when the SD card is in the PC, the app compares the plugin on it with the original and tells you if it is old, damaged or changed. **Install** puts the original back.
   - Each release lists the SHA-256 of both files, so you can check your download.
